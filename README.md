@@ -2,6 +2,8 @@
 
 A responsive pricing comparison page built with semantic HTML and CSS.
 
+**Live site:** [https://tinapaaay.github.io/Pricing-Comparison-Table/](https://tinapaaay.github.io/Pricing-Comparison-Table/)
+
 This project compares three subscription plans using a real HTML table. I first focused on an accessible table structure, then added CSS styling to make the comparison clean and easy to read.
 
 ## Features
